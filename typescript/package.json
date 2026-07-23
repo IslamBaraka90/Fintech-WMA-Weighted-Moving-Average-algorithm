@@ -1,0 +1,54 @@
+{
+  "name": "fintech-wma",
+  "version": "0.1.0",
+  "description": "Weighted Moving Average (WMA) algorithm for financial technical analysis — canonical linear WMA plus custom-weight generalization, cross-language.",
+  "keywords": [
+    "fintech",
+    "wma",
+    "weighted-moving-average",
+    "moving-average",
+    "technical-analysis",
+    "technical-indicators",
+    "trading",
+    "finance",
+    "quant",
+    "time-series",
+    "algorithm"
+  ],
+  "homepage": "https://thefintechbuilder.com/technical-indicators/trend-smoothing/wma/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IslamBaraka90/Fintech-WMA-Weighted-Moving-Average-algorithm.git"
+  },
+  "license": "MIT",
+  "author": "The Fintech Builder <islam.baraka.90@gmail.com>",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-strip-types --test \"test/*.test.ts\"",
+    "example": "node --experimental-strip-types examples/quickstart.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "optionalDependencies": {
+    "yahoo-finance2": "^2.11.3"
+  }
+}

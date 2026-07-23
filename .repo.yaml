@@ -1,0 +1,23 @@
+# Provenance for the publishing tool — links this standalone repo back to the
+# source topic package in the edufintech monorepo.
+repo_slug: "Fintech-WMA-Weighted-Moving-Average-algorithm"
+github: "IslamBaraka90/Fintech-WMA-Weighted-Moving-Average-algorithm"
+visibility: "public"
+
+derives_from:
+  topic_id: "D07-F01-A03"
+  title: "Weighted Moving Average (WMA)"
+  domain_id: "D07"
+  domain: "Technical Indicators"
+  family_id: "D07-F01"
+  family: "Trend Smoothing"
+  source_path: "algorithms/domains/D07-technical-indicators/D07-F01-trend-smoothing/D07-F01-A03-wma"
+
+article_url: "https://thefintechbuilder.com/technical-indicators/trend-smoothing/wma/"
+
+languages: ["python", "typescript"]
+
+# Split model: reader keeps the teaching snippet; this repo owns the production
+# implementation, the custom-weight generalization, the streaming engine, and
+# the Yahoo Finance use cases.
+model: "split"
