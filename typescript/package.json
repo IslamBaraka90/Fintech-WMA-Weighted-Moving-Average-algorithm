@@ -1,7 +1,7 @@
 {
   "name": "fintech-wma",
   "version": "0.1.0",
-  "description": "Weighted Moving Average (WMA) algorithm for financial technical analysis — canonical linear WMA plus custom-weight generalization, cross-language.",
+  "description": "Weighted Moving Average (WMA) algorithm for financial technical analysis \u2014 canonical linear WMA plus custom-weight generalization, cross-language.",
   "keywords": [
     "fintech",
     "wma",
@@ -46,6 +46,7 @@
     "example": "node --experimental-strip-types examples/quickstart.ts"
   },
   "devDependencies": {
+    "@types/node": "^22.0.0",
     "typescript": "^5.7.0"
   },
   "optionalDependencies": {
